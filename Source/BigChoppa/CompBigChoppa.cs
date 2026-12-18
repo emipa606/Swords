@@ -4,8 +4,6 @@ namespace BigChoppa;
 
 public class CompBigChoppa : ThingComp
 {
-    private bool isEquipped;
-
     public CompBigChoppa()
     {
         if (props is not CompProperties_BigChoppa)
@@ -59,10 +57,10 @@ public class CompBigChoppa : ThingComp
         {
             if (parent.IsHashIntervalTick(60))
             {
-                isEquipped = GetPawn != null;
+                field = GetPawn != null;
             }
 
-            var result = isEquipped;
+            var result = field;
 
             return result;
         }

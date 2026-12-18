@@ -6,5 +6,45 @@
     <BuildType Name="Release" />
   </Configurations>
   <Project Path="BigChoppa/BigChoppa.csproj" />
+  <Project Path="CompExtraSounds/CompExtraSounds.csproj" />
   <Project Path="WorkGiver_InspirationRequired/WorkGiver_InspirationRequired.csproj" />
+  <Folder Name="/XML/1.7/Defs/SoundDefs/">
+    <File Path="../1.7/Defs/SoundDefs/Flair.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Patches/">
+    <File Path="../1.7/Patches/Mechanics.xml" />
+    <File Path="../1.7/Patches/SheathYourSword.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/ThingDefs_Misc/" />
+  <Folder Name="/XML/1.7/Defs/ThingDefs_Misc/Weapons/">
+    <File Path="../1.7/Defs/ThingDefs_Misc/Weapons/MeleeSpacer.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/ResearchProjectDefs/">
+    <File Path="../1.7/Defs/ResearchProjectDefs/ResearchProjects_Various.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/ThingDefs_Buildings/">
+    <File Path="../1.7/Defs/ThingDefs_Buildings/BaseWorkGivers.xml" />
+    <File Path="../1.7/Defs/ThingDefs_Buildings/Buildings_Production.xml" />
+  </Folder>
+  <Folder Name="/XML/" />
+  <Folder Name="/XML/1.7/" />
+  <Folder Name="/XML/1.7/Defs/" />
+  <Folder Name="/XML/1.7/Defs/DamageDefs/">
+    <File Path="../1.7/Defs/DamageDefs/Damages_MeleeWeapon.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Hediffs/">
+    <File Path="../1.7/Defs/Hediffs/All_hediffs.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Maneuvers/">
+    <File Path="../1.7/Defs/Maneuvers/Maneuvers.xml" />
+  </Folder>
+  <Folder Name="/XML/About/">
+    <File Path="../About/about.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/ThingCategoryDefs/">
+    <File Path="../1.7/Defs/ThingCategoryDefs/ThingCategories.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/ToolCapacityDefs/">
+    <File Path="../1.7/Defs/ToolCapacityDefs/ToolCapacity.xml" />
+  </Folder>
 </Solution>

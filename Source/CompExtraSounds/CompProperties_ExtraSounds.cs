@@ -1,23 +1,21 @@
-using System;
 using Verse;
 
-namespace CompExtraSounds
+namespace CompExtraSounds;
+
+internal class CompProperties_ExtraSounds : CompProperties
 {
-	internal class CompProperties_ExtraSounds : CompProperties
-	{
-		public CompProperties_ExtraSounds()
-		{
-			this.compClass = typeof(CompExtraSounds);
-		}
+    public SoundDef soundExtra;
 
-		public SoundDef soundExtra;
+    public SoundDef soundExtraTwo;
 
-		public SoundDef soundExtraTwo;
+    public SoundDef soundHitBuilding;
 
-		public SoundDef soundHitBuilding;
+    public SoundDef soundHitPawn;
 
-		public SoundDef soundHitPawn;
+    public SoundDef soundMiss;
 
-		public SoundDef soundMiss;
-	}
+    public CompProperties_ExtraSounds()
+    {
+        compClass = typeof(CompExtraSounds);
+    }
 }
